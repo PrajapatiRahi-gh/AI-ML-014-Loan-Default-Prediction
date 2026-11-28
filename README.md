@@ -35,11 +35,6 @@ This project uses machine learning to predict loan default risk using borrower a
 ## Dataset
 Dataset file: `Loan_Default.csv`.
 
-The original dataset source URL must be added after it has been verified.
-
-## Project URL
-Paste your GitHub repository URL here.
-
 ## Student Details
 Prajapati Rahi Kanubhai  
 DAS013629  
